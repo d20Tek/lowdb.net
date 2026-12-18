@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Upcoming Release v1.4.5 (not yet published)
+
+### Changed
+
+- Updated Microsoft ASP.NET Core and Extensions package references from 10.0.14 to 10.0.16.
+
+### Security
+
+- Updated the test project's `Microsoft.AspNetCore.Components.Web` dependency to 10.0.16, so bUnit no longer resolves vulnerable `Microsoft.Extensions.Validation` 10.0.10; the resolved version is 10.0.16.
+
 ## Release v1.4.4
 
 ### Added
